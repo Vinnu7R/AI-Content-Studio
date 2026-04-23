@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter Studio - Minimalist Image Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Filter Studio</h1>
+            <p>Enhance your photos with simple, beautiful filters.</p>
+        </header>
+
+        <main>
+            <section id="upload-section" class="upload-area">
+                <div id="drop-zone" class="drop-zone">
+                    <div class="drop-zone-content">
+                        <svg class="upload-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                        <p>Drag & drop your image here or <span>browse</span></p>
+                        <input type="file" id="file-input" accept="image/png, image/jpeg" hidden>
+                    </div>
+                </div>
+            </section>
+
+            <section id="editor-section" class="editor-area hidden">
+                <div class="canvas-container">
+                    <canvas id="main-canvas"></canvas>
+                </div>
+
+                <div class="controls">
+                    <div class="filters-group">
+                        <h3>Filters</h3>
+                        <div id="filters-container" class="filters-grid">
+                            <button class="filter-btn active" data-filter="none">None</button>
+                            <button class="filter-btn" data-filter="grayscale">Grayscale</button>
+                            <button class="filter-btn" data-filter="sepia">Sepia</button>
+                            <button class="filter-btn" data-filter="brightness">Brightness</button>
+                            <button class="filter-btn" data-filter="contrast">Contrast</button>
+                            <button class="filter-btn" data-filter="vintage">Vintage</button>
+                        </div>
+                    </div>
+
+                    <div class="actions-group">
+                        <button id="reset-btn" class="secondary-btn">Reset</button>
+                        <button id="download-btn" class="primary-btn">Download PNG</button>
+                        <button id="new-image-btn" class="text-btn">Upload New Image</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 Filter Studio. No images are uploaded to any server.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
